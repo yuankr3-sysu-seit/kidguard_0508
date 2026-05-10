@@ -11,7 +11,11 @@
 
 ## 当前状态
 
-项目处于**第一阶段（跑通和确认）**，目录仅有数据集和规划文档，尚无代码。
+项目处于**第二阶段（训练和推理）**。第一阶段（跑通和确认）已完成：
+- 振振数据包（features.csv / jsonl / splits）已到位，格式对齐
+- ML 基线（随机森林 + XGBoost）已跑通，acc=0.784
+- ST-GCN 基线已跑通，支持窗口模式（30帧/15步）
+- 输出格式已定义，可视化同学可对接
 
 三位分工简述：
 - **袁康睿（ykr）**：模型训练、推理、封装
@@ -30,13 +34,16 @@
 ## 数据集结构
 
 ```
-Dataset/
-├── 1/          # 行为类别 1 样本视频
-├── 2/          # 行为类别 2 样本视频
-├── 3/          # 行为类别 3 样本视频
-├── 4/          # 行为类别 4 样本视频
-└── 正常/       # 正常行为样本视频
+Dataset/                  # 原始视频（40 个，按类别分目录）
+├── 1/ ~ 4/ 和 正常/
+data/processed/           # 振振处理后的特征和骨骼点
+├── features/features.csv        # 597 窗口 × 34 维特征
+├── keypoints_normalized/        # 57198 行 COCO-17 骨骼点
+└── splits/                      # train=28 / val=6 / test=6
 ```
+
+行为标签（振振正式命名）：
+0=正常, 1=原地折腾型, 2=死缠烂打型, 3=态势突变型, 4=步步紧逼与反复拉扯型
 
 ## 沟通风格
 
@@ -64,5 +71,7 @@ Dataset/
 - Python 3.8+
 - 传统 ML：scikit-learn（随机森林、XGBoost、SVM）
 - 深度学习：PyTorch、ST-GCN、Transformer
-- 骨骼点数据格式：[T, N, J, 3] 序列
-- 特征文件：CSV + 特征字典
+- 骨骼点数据格式：[T, N, J, 3] 序列，COCO-17
+- 特征文件：CSV + 特征字典（feature_dictionary.json）
+- 输出格式：三级 JSON（逐帧 + 事件 + 摘要），见 docs/output-format.md
+- 训练入口：`scripts/train_baseline.py --mode [ml|stgcn]`
