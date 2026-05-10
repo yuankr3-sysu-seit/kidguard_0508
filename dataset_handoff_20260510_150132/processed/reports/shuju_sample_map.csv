@@ -1,0 +1,41 @@
+﻿sample_id,label,video_id,source_video,pose_jsonl,rows_in_summary,rows_written,frames_processed,width,height,fps
+001,1,0_DzLlklZa0_4.avi,C:\Users\Lenovo\Desktop\shuju\1\0_DzLlklZa0_4.avi,shuju\pose_outputs\data\1__0_DzLlklZa0_4_keypoints.jsonl,1128,1128,150,1280,720,30.0
+002,1,10.mp4,C:\Users\Lenovo\Desktop\shuju\1\10.mp4,shuju\pose_outputs\data\1__10_keypoints.jsonl,670,670,159,1920,1080,30.0
+003,1,12.mp4,C:\Users\Lenovo\Desktop\shuju\1\12.mp4,shuju\pose_outputs\data\1__12_keypoints.jsonl,494,494,128,1920,1080,30.0
+004,1,1DwRGRND_1.avi,C:\Users\Lenovo\Desktop\shuju\1\1DwRGRND_1.avi,shuju\pose_outputs\data\1__1DwRGRND_1_keypoints.jsonl,499,499,150,320,240,30.0
+005,1,56.mp4,C:\Users\Lenovo\Desktop\shuju\1\56.mp4,shuju\pose_outputs\data\1__56_keypoints.jsonl,704,704,234,1920,1080,30.0
+006,1,7R1m3V8C30g_0.avi,C:\Users\Lenovo\Desktop\shuju\1\7R1m3V8C30g_0.avi,shuju\pose_outputs\data\1__7R1m3V8C30g_0_keypoints.jsonl,1073,1073,150,1280,720,30.0
+007,1,9.mp4,C:\Users\Lenovo\Desktop\shuju\1\9.mp4,shuju\pose_outputs\data\1__9_keypoints.jsonl,510,510,122,1920,1080,30.0
+008,1,_2RYnSFPD_U_0.avi,C:\Users\Lenovo\Desktop\shuju\1\_2RYnSFPD_U_0.avi,shuju\pose_outputs\data\1___2RYnSFPD_U_0_keypoints.jsonl,1501,1501,150,1280,720,30.0
+009,2,108.mp4,C:\Users\Lenovo\Desktop\shuju\2\108.mp4,shuju\pose_outputs\data\2__108_keypoints.jsonl,619,619,171,1920,1080,30.0
+010,2,1dsLuL5Lvbc_0.avi,C:\Users\Lenovo\Desktop\shuju\2\1dsLuL5Lvbc_0.avi,shuju\pose_outputs\data\2__1dsLuL5Lvbc_0_keypoints.jsonl,291,291,150,1280,720,30.0
+011,2,1dsLuL5Lvbc_1.avi,C:\Users\Lenovo\Desktop\shuju\2\1dsLuL5Lvbc_1.avi,shuju\pose_outputs\data\2__1dsLuL5Lvbc_1_keypoints.jsonl,188,188,150,1280,720,30.0
+012,2,1dsLuL5Lvbc_2.avi,C:\Users\Lenovo\Desktop\shuju\2\1dsLuL5Lvbc_2.avi,shuju\pose_outputs\data\2__1dsLuL5Lvbc_2_keypoints.jsonl,193,193,150,1280,720,30.0
+013,2,38.mp4,C:\Users\Lenovo\Desktop\shuju\2\38.mp4,shuju\pose_outputs\data\2__38_keypoints.jsonl,515,515,201,1920,1080,30.0
+014,2,8.mp4,C:\Users\Lenovo\Desktop\shuju\2\8.mp4,shuju\pose_outputs\data\2__8_keypoints.jsonl,1020,1020,203,1920,1080,30.0
+015,2,_TwPzPRK7dc_0.avi,C:\Users\Lenovo\Desktop\shuju\2\_TwPzPRK7dc_0.avi,shuju\pose_outputs\data\2___TwPzPRK7dc_0_keypoints.jsonl,904,904,150,1280,720,30.0
+016,2,GafFu4IZtIA_3.avi,C:\Users\Lenovo\Desktop\shuju\2\GafFu4IZtIA_3.avi,shuju\pose_outputs\data\2__GafFu4IZtIA_3_keypoints.jsonl,848,848,150,1280,720,30.0
+017,2,GafFu4IZtIA_4.avi,C:\Users\Lenovo\Desktop\shuju\2\GafFu4IZtIA_4.avi,shuju\pose_outputs\data\2__GafFu4IZtIA_4_keypoints.jsonl,897,897,150,1280,720,30.0
+018,3,0_DzLlklZa0_3.avi,C:\Users\Lenovo\Desktop\shuju\3\0_DzLlklZa0_3.avi,shuju\pose_outputs\data\3__0_DzLlklZa0_3_keypoints.jsonl,1172,1172,150,1280,720,30.0
+019,3,16.mp4,C:\Users\Lenovo\Desktop\shuju\3\16.mp4,shuju\pose_outputs\data\3__16_keypoints.jsonl,703,703,159,1920,1080,30.0
+020,3,18.mp4,C:\Users\Lenovo\Desktop\shuju\3\18.mp4,shuju\pose_outputs\data\3__18_keypoints.jsonl,781,781,192,1920,1080,30.0
+021,3,7R1m3V8C30g_1.avi,C:\Users\Lenovo\Desktop\shuju\3\7R1m3V8C30g_1.avi,shuju\pose_outputs\data\3__7R1m3V8C30g_1_keypoints.jsonl,983,983,150,1280,720,30.0
+022,3,7R1m3V8C30g_2.avi,C:\Users\Lenovo\Desktop\shuju\3\7R1m3V8C30g_2.avi,shuju\pose_outputs\data\3__7R1m3V8C30g_2_keypoints.jsonl,949,949,150,1280,720,30.0
+023,3,GafFu4IZtIA_0.avi,C:\Users\Lenovo\Desktop\shuju\3\GafFu4IZtIA_0.avi,shuju\pose_outputs\data\3__GafFu4IZtIA_0_keypoints.jsonl,980,980,150,1280,720,30.0
+024,3,屏幕录制 2026-05-02 161326.mp4,C:\Users\Lenovo\Desktop\shuju\3\屏幕录制 2026-05-02 161326.mp4,shuju\pose_outputs\data\3__屏幕录制_2026-05-02_161326_keypoints.jsonl,966,966,425,1474,934,30.0
+025,3,屏幕录制 2026-05-02 161419.mp4,C:\Users\Lenovo\Desktop\shuju\3\屏幕录制 2026-05-02 161419.mp4,shuju\pose_outputs\data\3__屏幕录制_2026-05-02_161419_keypoints.jsonl,1677,1677,543,1474,934,30.0
+026,3,屏幕录制 2026-05-02 162035.mp4,C:\Users\Lenovo\Desktop\shuju\3\屏幕录制 2026-05-02 162035.mp4,shuju\pose_outputs\data\3__屏幕录制_2026-05-02_162035_keypoints.jsonl,1092,1092,401,1474,934,30.0
+027,3,屏幕录制 2026-05-02 162223.mp4,C:\Users\Lenovo\Desktop\shuju\3\屏幕录制 2026-05-02 162223.mp4,shuju\pose_outputs\data\3__屏幕录制_2026-05-02_162223_keypoints.jsonl,2180,2180,792,1474,934,30.0
+028,3,屏幕录制 2026-05-02 162331.mp4,C:\Users\Lenovo\Desktop\shuju\3\屏幕录制 2026-05-02 162331.mp4,shuju\pose_outputs\data\3__屏幕录制_2026-05-02_162331_keypoints.jsonl,2648,2648,672,1474,934,30.0
+029,4,0_DzLlklZa0_5.avi,C:\Users\Lenovo\Desktop\shuju\4\0_DzLlklZa0_5.avi,shuju\pose_outputs\data\4__0_DzLlklZa0_5_keypoints.jsonl,1370,1370,150,1280,720,30.0
+030,4,0_DzLlklZa0_6.avi,C:\Users\Lenovo\Desktop\shuju\4\0_DzLlklZa0_6.avi,shuju\pose_outputs\data\4__0_DzLlklZa0_6_keypoints.jsonl,1356,1356,150,1280,720,30.0
+031,0,14.mp4,C:\Users\Lenovo\Desktop\shuju\正常\14.mp4,shuju\pose_outputs\data\正常__14_keypoints.jsonl,750,750,150,1920,1080,30.0
+032,0,19.mp4,C:\Users\Lenovo\Desktop\shuju\正常\19.mp4,shuju\pose_outputs\data\正常__19_keypoints.jsonl,296,296,74,1920,1080,30.0
+033,0,20.mp4,C:\Users\Lenovo\Desktop\shuju\正常\20.mp4,shuju\pose_outputs\data\正常__20_keypoints.jsonl,407,407,101,1920,1080,30.0
+034,0,4.mp4,C:\Users\Lenovo\Desktop\shuju\正常\4.mp4,shuju\pose_outputs\data\正常__4_keypoints.jsonl,676,676,107,1920,1080,30.0
+035,0,屏幕录制 2026-05-02 153057.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 153057.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_153057_keypoints.jsonl,5556,5556,442,1428,934,30.0
+036,0,屏幕录制 2026-05-02 153149.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 153149.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_153149_keypoints.jsonl,3860,3860,362,1428,934,30.0
+037,0,屏幕录制 2026-05-02 155926.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 155926.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_155926_keypoints.jsonl,4449,4449,376,1428,934,30.0
+038,0,屏幕录制 2026-05-02 160501.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 160501.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_160501_keypoints.jsonl,3278,3278,359,1428,934,30.0
+039,0,屏幕录制 2026-05-02 160800.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 160800.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_160800_keypoints.jsonl,4400,4400,340,1474,934,30.0
+040,0,屏幕录制 2026-05-02 160846.mp4,C:\Users\Lenovo\Desktop\shuju\正常\屏幕录制 2026-05-02 160846.mp4,shuju\pose_outputs\data\正常__屏幕录制_2026-05-02_160846_keypoints.jsonl,4665,4665,359,1474,934,30.0

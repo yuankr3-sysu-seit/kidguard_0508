@@ -1,0 +1,231 @@
+{
+  "feature_version": "v0.1.0",
+  "metadata_columns": [
+    "sample_id",
+    "video_id",
+    "window_id",
+    "window_start_frame",
+    "window_end_frame",
+    "label"
+  ],
+  "feature_columns": [
+    {
+      "name": "frame_count",
+      "group": "basic",
+      "dtype": "int",
+      "description": "窗口内帧数量"
+    },
+    {
+      "name": "record_count",
+      "group": "basic",
+      "dtype": "int",
+      "description": "窗口内 person-frame 记录数量"
+    },
+    {
+      "name": "n_persons_mean",
+      "group": "spatial",
+      "dtype": "float",
+      "description": "每帧平均人数"
+    },
+    {
+      "name": "n_persons_max",
+      "group": "spatial",
+      "dtype": "float",
+      "description": "单帧最大人数"
+    },
+    {
+      "name": "visible_ratio_mean",
+      "group": "quality",
+      "dtype": "float",
+      "description": "可见骨骼点比例均值"
+    },
+    {
+      "name": "bbox_area_mean",
+      "group": "spatial",
+      "dtype": "float",
+      "description": "图像归一化检测框面积均值"
+    },
+    {
+      "name": "bbox_area_std",
+      "group": "spatial",
+      "dtype": "float",
+      "description": "图像归一化检测框面积标准差"
+    },
+    {
+      "name": "pair_distance_mean",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "同帧两两人物中心距离均值"
+    },
+    {
+      "name": "pair_distance_min",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "同帧两两人物中心距离最小值"
+    },
+    {
+      "name": "pair_distance_std",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "两两人物距离标准差"
+    },
+    {
+      "name": "nearest_distance_mean",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "每个人最近邻距离均值"
+    },
+    {
+      "name": "group_density_mean",
+      "group": "group",
+      "dtype": "float",
+      "description": "人物中心包围区域内的人数密度均值"
+    },
+    {
+      "name": "group_spread_mean",
+      "group": "group",
+      "dtype": "float",
+      "description": "人物相对群体中心的平均离散度"
+    },
+    {
+      "name": "group_spread_std",
+      "group": "group",
+      "dtype": "float",
+      "description": "群体离散度标准差"
+    },
+    {
+      "name": "bbox_iou_mean",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "同帧人物检测框 IoU 均值"
+    },
+    {
+      "name": "bbox_iou_max",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "同帧人物检测框 IoU 最大值，可近似表示身体接触/遮挡"
+    },
+    {
+      "name": "contact_ratio",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "满足近距离或高 IoU 的人物对比例"
+    },
+    {
+      "name": "speed_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "人物中心速度均值"
+    },
+    {
+      "name": "speed_max",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "人物中心速度最大值"
+    },
+    {
+      "name": "speed_std",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "人物中心速度标准差"
+    },
+    {
+      "name": "acceleration_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "人物中心加速度均值"
+    },
+    {
+      "name": "direction_change_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "连续运动方向夹角均值，单位弧度"
+    },
+    {
+      "name": "path_length_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "窗口内单人轨迹长度均值"
+    },
+    {
+      "name": "displacement_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "窗口内单人首尾位移均值"
+    },
+    {
+      "name": "movement_energy_mean",
+      "group": "temporal",
+      "dtype": "float",
+      "description": "速度平方均值，表示运动强度"
+    },
+    {
+      "name": "in_place_burst_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "高运动强度但总体位移小的程度"
+    },
+    {
+      "name": "approach_speed_mean",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "人物对距离缩短速度均值"
+    },
+    {
+      "name": "approach_speed_max",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "人物对距离缩短速度最大值"
+    },
+    {
+      "name": "separation_speed_mean",
+      "group": "interaction",
+      "dtype": "float",
+      "description": "人物对距离拉开速度均值"
+    },
+    {
+      "name": "pursuit_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "一方运动方向指向另一方且距离缩短的强度"
+    },
+    {
+      "name": "pull_push_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "人物间距离反复变化强度，提示拉扯"
+    },
+    {
+      "name": "group_convergence_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "窗口首尾群体离散度下降量，提示扎堆"
+    },
+    {
+      "name": "group_dispersion_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "窗口首尾群体离散度上升量，提示散开"
+    },
+    {
+      "name": "sudden_group_change_score",
+      "group": "behavior_hint",
+      "dtype": "float",
+      "description": "相邻帧群体离散度最大变化量，提示态势突变"
+    }
+  ],
+  "label_column": "label",
+  "label_type": "int",
+  "label_mapping": {
+    "0": "normal",
+    "1": "in_place_burst",
+    "2": "prolonged_contact",
+    "3": "group_state_change",
+    "4": "asymmetric_chase_pull"
+  },
+  "primary_keys": [
+    "sample_id",
+    "video_id",
+    "window_id"
+  ]
+}

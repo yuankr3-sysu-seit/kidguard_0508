@@ -1,0 +1,13 @@
+{
+  "input_path": "data\\processed\\cleaned_keypoints.jsonl",
+  "normalized_path": "data\\processed\\keypoints_normalized\\normalized_keypoints.jsonl",
+  "record_count": 57198,
+  "normalization_mode": "bbox_01",
+  "records_missing_image_size": 0,
+  "keypoints_missing_xy_after_normalization": 0,
+  "coordinate_contract": {
+    "keypoints.x/keypoints.y": "bbox-normalized coordinates in [0,1] when mode=bbox_01",
+    "keypoints.x_image/keypoints.y_image": "absolute image pixel coordinates",
+    "center_image": "bbox center normalized by image width/height when image size is available"
+  }
+}

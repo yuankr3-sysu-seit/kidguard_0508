@@ -1,0 +1,32 @@
+{
+  "raw_path": "data/raw/shuju_keypoints.jsonl",
+  "cleaned_path": "data\\processed\\cleaned_keypoints.jsonl",
+  "raw_count": 57248,
+  "removed_count": 50,
+  "final_count": 57198,
+  "removed_by_reason": {
+    "low_quality_pose": 50
+  },
+  "label_distribution_before": {
+    "asymmetric_chase_pull": 2726,
+    "group_state_change": 14131,
+    "in_place_burst": 6579,
+    "normal": 28337,
+    "prolonged_contact": 5475
+  },
+  "label_distribution_after": {
+    "asymmetric_chase_pull": 2704,
+    "group_state_change": 14131,
+    "in_place_burst": 6569,
+    "normal": 28337,
+    "prolonged_contact": 5457
+  },
+  "sample_count": 40,
+  "video_count": 40,
+  "frame_count": 9366,
+  "person_track_count": 1054,
+  "notes": [
+    "raw_count/final_count are record counts; one record means one person in one frame.",
+    "Use sample_count and frame_count to report dataset size at sample/video granularity."
+  ]
+}

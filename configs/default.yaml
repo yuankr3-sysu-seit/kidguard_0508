@@ -1,0 +1,69 @@
+# KidGuard 0508 默认配置
+# =====================
+# 数据格式对齐振振的实际输出：
+#   features.csv  — 窗口级特征（一行=一个时间窗口）
+#   normalized_keypoints.jsonl — 逐帧骨骼点（一行=一帧一个人）
+#   splits/*.csv — 数据集划分（按 sample_id 过滤）
+
+dataset:
+  class_names: ["正常", "原地折腾型", "死缠烂打型", "态势突变型", "步步紧逼与反复拉扯型"]
+  # 振振正式行为名称映射:
+  # 0=normal, 1=in_place_burst, 2=prolonged_contact,
+  # 3=group_state_change, 4=asymmetric_chase_pull
+  num_classes: 5
+  dataset_dir: Dataset  # 原始视频目录
+
+  # 振振提供的处理后数据（相对于项目根目录）
+  processed_dir: data/processed
+  features_file: data/processed/features/features.csv
+  keypoints_file: data/processed/keypoints_normalized/normalized_keypoints.jsonl
+  split_dir: data/processed/splits
+
+  # 数据集划分（如果没有 split_dir 则用按比例切分）
+  val_ratio: 0.2
+  train_seed: 42
+
+  # 特征列名配置（排除主键和标签后的列均为特征）
+  feature_key_cols:
+    - sample_id
+    - video_id
+    - window_id
+    - window_start_frame
+    - window_end_frame
+  label_col: label
+
+  # 骨骼点参数（对齐 COCO-17 + JSONL 格式）
+  skeleton:
+    format: "COCO-17"
+    num_keypoints: 17
+    sequence_length: 30  # 匹配振振滑窗长度
+    dim: 3  # x, y, confidence
+    # JSONL 中 keypoints 字段的子字段
+    coord_fields: ["x", "y", "confidence"]
+
+  # 振振的实际滑窗参数（对齐 features.csv 和 jsonl）
+  window_size_frames: 30
+  stride_frames: 15
+
+training:
+  batch_size: 16
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 1e-4
+  device: "cuda"
+  num_workers: 4
+  early_stop_patience: 20
+
+model:
+  name: "stgcn"
+  stgcn:
+    in_channels: 3
+    num_nodes: 17
+    graph_layout: "coco"
+    hidden_channels: [64, 128, 256]
+    dropout: 0.1
+
+output:
+  save_dir: outputs
+  log_interval: 10
+  eval_interval: 1

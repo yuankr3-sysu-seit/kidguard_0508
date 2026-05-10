@@ -1,0 +1,41 @@
+{
+  "input_path": "data\\processed\\keypoints_normalized\\normalized_keypoints.jsonl",
+  "output_dir": "data\\processed\\splits",
+  "group_by": "sample_id",
+  "seed": 20260508,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "group_count": 40,
+  "split_counts": {
+    "test": 6,
+    "train": 28,
+    "val": 6
+  },
+  "label_counts_by_split": {
+    "test": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1
+    },
+    "train": {
+      "0": 7,
+      "1": 6,
+      "2": 6,
+      "3": 8,
+      "4": 1
+    },
+    "val": {
+      "0": 2,
+      "1": 1,
+      "2": 1,
+      "3": 2
+    }
+  },
+  "leakage_check": "Each sample_id appears in exactly one split.",
+  "notes": []
+}

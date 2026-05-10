@@ -1,0 +1,18 @@
+{
+  "pose_root": "shuju\\pose_outputs",
+  "raw_output": "data\\raw\\shuju_keypoints.jsonl",
+  "sample_map": "data\\raw\\shuju_sample_map.csv",
+  "summary_rows": 40,
+  "samples_written": 40,
+  "records_read": 57248,
+  "records_written": 57248,
+  "label_counts_by_sample": {
+    "0": 10,
+    "1": 8,
+    "2": 9,
+    "3": 11,
+    "4": 2
+  },
+  "skipped_files": [],
+  "person_id_policy": "track_id if present; otherwise nearest-center tracking over bbox centers"
+}

@@ -1,0 +1,11 @@
+{
+  "input_path": "data\\processed\\keypoints_normalized\\normalized_keypoints.jsonl",
+  "features_path": "data\\processed\\features\\features.csv",
+  "feature_dictionary_path": "data\\processed\\features\\feature_dictionary.json",
+  "feature_version": "v0.1.0",
+  "sample_count": 40,
+  "window_count": 597,
+  "feature_count": 40,
+  "window_size_frames": 30,
+  "stride_frames": 15
+}
